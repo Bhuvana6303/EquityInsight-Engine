@@ -1,0 +1,117 @@
+@import "tailwindcss";
+
+:root {
+  --color-bg: #1f2328;
+  --color-card-bg: rgba(44, 49, 56, 0.94);
+  --color-card-border: rgba(255, 255, 255, 0.06);
+  --font-sans: "Segoe UI", Arial, Helvetica, sans-serif;
+}
+
+body {
+  background:
+    radial-gradient(circle at top left,
+      rgba(20, 184, 166, 0.04),
+      transparent 35%),
+    radial-gradient(circle at bottom right,
+      rgba(255, 255, 255, 0.03),
+      transparent 40%),
+    linear-gradient(
+      135deg,
+      #1f2328 0%,
+      #2b3138 45%,
+      #353c45 100%
+    );
+
+  color: #f8fafc;
+  font-family: var(--font-sans);
+  min-height: 100vh;
+  overflow-x: hidden;
+
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+button {
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+/* Glass Card */
+
+.glass-card {
+  background: var(--color-card-bg);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid var(--color-card-border);
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+  transition: all 0.25s ease;
+}
+
+.glass-card:hover {
+  border-color: rgba(255, 255, 255, 0.12);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.18);
+}
+
+/* Scrollbar */
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #2b3138;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #14b8a6;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #0d9488;
+}
+
+/* Progress Ring */
+
+@keyframes progressDraw {
+  from {
+    stroke-dashoffset: 283;
+  }
+}
+
+.animate-progress-ring {
+  animation: progressDraw 1s ease forwards;
+}
+
+/* Pulse Glow */
+
+@keyframes pulseGlow {
+  0%,
+  100% {
+    box-shadow: 0 0 6px rgba(20, 184, 166, 0.15);
+  }
+
+  50% {
+    box-shadow: 0 0 10px rgba(20, 184, 166, 0.22);
+  }
+}
+
+.pulse-glow {
+  animation: pulseGlow 2s infinite;
+}
+
+/* Inputs */
+
+input::placeholder {
+  color: #9ca3af;
+}
+
+/* Text Selection */
+
+::selection {
+  background: rgba(20, 184, 166, 0.25);
+  color: #ffffff;
+}

@@ -1,36 +1,192 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# EquityInsight Engine
 
-## Getting Started
+AI-powered Investment Research Agent built with **Next.js**, **TypeScript**, **Tailwind CSS**, and **Google Gemini 2.5 Flash**. The application analyzes companies and generates AI-powered investment research reports, including business insights, strengths, risks, investment scores, confidence levels, and recommendations.
 
-First, run the development server:
+---
+
+## 🚀 Live Demo
+
+**Live Website:**  
+https://equity-insight-engine.vercel.app
+
+**GitHub Repository:**  
+https://github.com/Bhuvana6303/EquityInsight-Engine
+
+---
+
+## 📌 Features
+
+- AI-powered company analysis
+- Company comparison
+- Business overview generation
+- Business model analysis
+- Investment score (0–100)
+- Confidence score
+- AI recommendation (INVEST / PASS)
+- Key strengths identification
+- Risk factor analysis
+- Search history
+- Responsive dashboard
+
+---
+
+## 🛠️ Tech Stack
+
+### Frontend
+- Next.js 16
+- React
+- TypeScript
+- Tailwind CSS
+
+### Backend
+- Next.js API Routes
+
+### AI
+- Google Gemini 2.5 Flash
+
+### Development Tools
+- Visual Studio Code
+- Git
+- GitHub
+- Vercel
+
+---
+
+## 📂 Project Structure
+
+```text
+app/
+│
+├── api/
+│   └── analyze/
+├── globals.css
+├── layout.tsx
+└── page.tsx
+
+components/
+│
+├── CompanyForm.tsx
+├── Header.tsx
+├── Footer.tsx
+├── Loading.tsx
+└── ReportCard.tsx
+
+README.md
+PROJECT_PLAN.md
+package.json
+```
+
+---
+
+## ⚙️ Installation
+
+Clone the repository
+
+```bash
+git clone https://github.com/Bhuvana6303/EquityInsight-Engine.git
+```
+
+Install dependencies
+
+```bash
+npm install
+```
+
+Create an environment file
+
+```text
+.env.local
+```
+
+Add your Gemini API key
+
+```env
+GEMINI_API_KEY=YOUR_API_KEY
+```
+
+Run the development server
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```text
+http://localhost:3000
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+---
 
-## Learn More
+## 🏗️ Production Build
 
-To learn more about Next.js, take a look at the following resources:
+```bash
+npm run build
+npm start
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+---
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 🔄 How It Works
 
-## Deploy on Vercel
+1. Enter a company name.
+2. The frontend sends the request to the backend API.
+3. Google Gemini AI analyzes the company.
+4. The AI returns structured JSON.
+5. The dashboard displays:
+   - Company Overview
+   - Business Model
+   - Strengths
+   - Risks
+   - Investment Score
+   - Confidence Level
+   - Investment Recommendation
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+---
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 📸 Screenshots
+
+> Add screenshots here after uploading them.
+
+### Home Dashboard
+
+*(Insert Screenshot)*
+
+### Company Analysis
+
+*(Insert Screenshot)*
+
+### Company Comparison
+
+*(Insert Screenshot)*
+
+---
+
+## 🚀 Future Enhancements
+
+- Real-time stock market integration
+- Financial ratio analysis
+- Interactive charts
+- PDF report export
+- Portfolio tracking
+- News sentiment analysis
+- Historical performance analysis
+- Multi-company benchmarking
+
+---
+
+## ⚠️ Disclaimer
+
+This project is intended for educational and demonstration purposes only. The AI-generated investment recommendations should not be considered financial advice.
+
+---
+
+## 👩‍💻 Author
+
+**Bhuvana Gundepalli**
+
+B.Tech – Computer Science and Engineering
+
+Cloud Computing Specialization
+
+AI Investment Research Agent Internship Assignment

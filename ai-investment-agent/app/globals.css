@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+body{
+    background:#f1f5f9;
+    color:#0f172a;
+    font-family:Arial,Helvetica,sans-serif;
+}
+
+button{
+    cursor:pointer;
+}
+
+.card{
+
+    background:white;
+
+    border-radius:18px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+    padding:24px;
+
+}
+
+.title{
+
+font-size:30px;
+
+font-weight:bold;
+
+}
+
+.subtitle{
+
+color:#64748b;
+
+margin-top:8px;
+
+}
+
+.section-title{
+
+font-size:22px;
+
+font-weight:700;
+
+margin-bottom:12px;
+
+}
+
+.green{
+
+color:#16a34a;
+
+}
+
+.red{
+
+color:#dc2626;
+
+}
